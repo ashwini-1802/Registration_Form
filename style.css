@@ -1,0 +1,207 @@
+/* Basic reset & box-sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: #f2f3f7;
+  color: #333;
+}
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Main title */
+.main-title {
+  text-align: center;
+  font-size: 1.8em;
+  padding: 12px 0;
+  margin-bottom: 20px;
+  background: #f4f8ff;
+  color: #4a4cab;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Form wrapper */
+.form-wrapper {
+  background: linear-gradient(to right, #8a2be2, #ff2d8b);
+  padding: 6px; /* for the border effect */
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+.form-wrapper .form-title {
+  background: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 1.5em;
+  color: #fff;
+  /* But since the wrapper has gradient, we invert: */
+  color: white;
+  background: transparent;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+.form-wrapper form {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 6px;
+}
+
+/* Rows and columns layout */
+.row {
+   
+  margin-bottom: 16px;
+}
+.row .col {
+  float: left;
+  width: 48%;
+  margin-right: 4%;
+}
+.row .col:last-child {
+  margin-right: 0;
+}
+@media (max-width: 600px) {
+  .row .col {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/* country */
+ .row.country-row {
+  display: flex;
+  align-items: center; /* vertically center the label and select */
+   gap: 10px;
+}
+.row.country-row label {
+  width: 120px; /* or whatever width aligns with your other labels */
+   text-align: right;
+}
+.row.country-row select {
+  flex: 1;
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding: 8px 10px;
+}  
+ 
+
+
+
+
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  font-size: 0.9em;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #8a2be2;
+  box-shadow: 0 0 4px rgba(138,43,226,0.2);
+}
+
+/* DOB group inline */
+.dob-group {
+  display: flex;
+  gap: 10px;
+}
+.dob-group select {
+  flex: 1;
+}
+
+/* Radio & checkbox groups */
+.radio-group,
+.checkbox-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.radio-group label,
+.checkbox-group label {
+  font-weight: normal;
+  font-size: 0.9em;
+}
+
+/* Textarea */
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Qualification table styling */
+.qual-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.qual-table thead th {
+  background: #f0f0f0;
+  padding: 10px;
+  font-size: 0.9em;
+  border-bottom: 1px solid #ccc;
+}
+.qual-table tbody td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+.qual-table input[type="text"] {
+  width: 100%;
+  padding: 6px;
+  font-size: 0.9em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.btn-row {
+  text-align: right;
+  margin-top: 20px;
+}
+.btn {
+  padding: 10px 20px;
+  border: none;
+  font-size: 0.9em;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn.reset {
+  background: #fff;
+  color: #555;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+.btn.submit {
+  background: #8a2be2;
+  color: #fff;
+}
+
+/* Footer title */
+.footer-title {
+  text-align: center;
+  font-size: 1.3em;
+  padding: 12px 0;
+  background: #ecfffa;
+  color: #009a77;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
